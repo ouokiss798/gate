@@ -51,14 +51,14 @@ DEFAULT_VPNGATE_API = "http://www.vpngate.net/api/iphone/"
 DEFAULT_VPNGATE_MIRROR = (
     "https://raw.githubusercontent.com/fdciabdul/Vpngate-Scraper-API/main/json/data.json"
 )
-DEFAULT_OPTIMAL_API = ""
+DEFAULT_OPTIMAL_API = "https://bestcf.pages.dev/xinyitang3/ipv4.txt"
 
 # 占位符检测：命中任意一个就认为用户还没配置
-PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
+PLACEHOLDER_MARKERS = ("https://ouokiss798.github.io/gate/nodes.txt")
 
 # 静态优选域名池（可用 EDGE_HOSTS 整体覆盖）
 DEFAULT_EDGE_HOSTS = [
-    "saas.sin.fan:443",
+    "vip.pjq.cc.cd:443",
     "www.mfyx.cn:443",
     "cf.nyanya.moe:443",
     "cf.877774.xyz:443",
