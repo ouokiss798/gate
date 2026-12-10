@@ -51,7 +51,7 @@ DEFAULT_VPNGATE_API = "http://www.vpngate.net/api/iphone/"
 DEFAULT_VPNGATE_MIRROR = (
     "https://raw.githubusercontent.com/fdciabdul/Vpngate-Scraper-API/main/json/data.json"
 )
-DEFAULT_OPTIMAL_API = "https://bestcf.pages.dev/xinyitang3/ipv4.txt"
+DEFAULT_OPTIMAL_API = "https://cf.090227.xyz/cmcc?ips=8port=443"
 
 # 占位符检测：命中任意一个就认为用户还没配置
 PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
@@ -61,7 +61,7 @@ DEFAULT_EDGE_HOSTS = [
     "vip.pjq.cc.cd:443",
     "www.mfyx.cn:443",
     "cf.nyanya.moe:443",
-    "cf.877774.xyz:443",
+    "www.dbs.com:443",
     "cdn.204910.best:443",
     "cdn.ctn32.us.kg:443",
     "p.etime.vip:443",
@@ -72,6 +72,9 @@ DEFAULT_EDGE_HOSTS = [
     "best.hzample.kdns.fr:443",
     "ctsg.cfyx.aliyun.20237737.xyz:443",
     "china-unicom.cname.cloudflare.468123.xyz:443",
+    "www.shopify.com:443",
+    "www.cortera.com:443",
+    "openai.com:443",
 ]
 
 DATA_CENTER_ORG_KEYWORDS = [
